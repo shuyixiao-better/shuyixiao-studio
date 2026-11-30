@@ -206,7 +206,7 @@ GitPulse 的使命，就是让这些**被忽视的价值**，重新被看见：
   <table>
     <tr>
       <td align="center">
-        <img src="/images/境焕微信.jpg" width="280" alt="境焕微信">
+        <img src="/images/舒一笑不秃头微信.jpg" width="280" alt="境焕微信">
         <br>
         <sub>扫码添加微信好友，备注 <strong>PandaCoder工具宇宙交流</strong>，可以拉你进微信交流群</sub>
       </td>

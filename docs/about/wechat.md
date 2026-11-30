@@ -50,7 +50,7 @@ author: 境焕
 <table>
   <tr>
     <td align="center">
-        <img src="/images/境焕微信.jpg" width="280" alt="境焕微信">
+        <img src="/images/舒一笑不秃头微信.jpg" width="280" alt="境焕微信">
         <br>
         <sub>扫码添加微信，一起聊技术、聊生活、聊有趣的事（备注：<strong>唠唠嗑</strong>）</sub>
       </td>
