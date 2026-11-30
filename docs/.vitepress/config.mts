@@ -99,6 +99,11 @@ function sitemapUrlToFile(url: string): string {
 // 两个平台都使用自定义域名，所以 base 都是根路径
 const base = '/'
 
+// Brand identity — 以诗心写代码，以匠心走人生 · Build with logic. Live with poetry.
+const SITE_TITLE = 'PoeticCoder'
+const SITE_DESCRIPTION = 'PoeticCoder · 境焕的个人数字品牌：以诗心写代码，以匠心走人生。关于 Java 与 AI 工程、自研开发者工具、独立创造与长期主义的写作。Build with logic. Live with poetry.'
+const BRAND_FONTS_URL = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap'
+
 // https://vitepress.dev/reference/site-config
 export default withMermaid(defineConfig({
   base,
@@ -114,14 +119,23 @@ export default withMermaid(defineConfig({
     transformItems: (items) => items.filter(item => !NOINDEX_PAGES.has(sitemapUrlToFile(item.url)))
   },
 
-  title: "境焕的博客",
-  description: "境焕的个人博客：写过多年 Java 与 AI 工程，如今探索量化交易、Web3、健身与薄肌理论，记录实践与复盘。",
+  lang: 'zh-CN',
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
   head: [
-    ['link', { rel: 'icon', href: `${base}favicon.svg` }],
-    // JetBrains Mono 字体用于代码显示
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap' }],
+    ['link', { rel: 'icon', href: `${base}favicon.svg`, type: 'image/svg+xml' }],
+    ['meta', { name: 'theme-color', content: '#F8F7F2', media: '(prefers-color-scheme: light)' }],
+    ['meta', { name: 'theme-color', content: '#151A18', media: '(prefers-color-scheme: dark)' }],
+    ['meta', { name: 'author', content: '境焕 · PoeticCoder' }],
+    ['meta', { property: 'og:site_name', content: 'PoeticCoder' }],
+    // Brand typography: Noto Serif SC (标题) · Noto Sans SC (正文) · Inter (英文) · JetBrains Mono (代码)
+    // Loaded non-blocking; system CJK fonts are the fallback when Google Fonts is unreachable.
+    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
+    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
+    ['link', { rel: 'preload', as: 'style', href: BRAND_FONTS_URL, onload: "this.onload=null;this.rel='stylesheet'" }],
+    ['noscript', {}, `<link rel="stylesheet" href="${BRAND_FONTS_URL}">`],
     // RSS Feed
-    ['link', { rel: 'alternate', type: 'application/rss+xml', href: 'https://www.poeticcoder.com/rss.xml', title: '境焕的技术博客 RSS Feed' }],
+    ['link', { rel: 'alternate', type: 'application/rss+xml', href: 'https://www.poeticcoder.com/rss.xml', title: 'PoeticCoder RSS Feed' }],
     // Google AdSense
     ['script', {
       async: '',
@@ -136,10 +150,10 @@ export default withMermaid(defineConfig({
   // 移除css配置，改用theme方式引入
   themeConfig: {
     // 网站logo
-    logo: '/logo.png',
+    logo: { light: '/brand/mark.svg', dark: '/brand/mark-dark.svg', alt: 'PoeticCoder' },
+    siteTitle: 'PoeticCoder',
     // 导航栏
     nav: pruneNav([
-      { text: '首页', link: '/' },
       { text: '文章', link: '/articles/' },
       { text: '专栏', items: [
         { text: '思考与人生', items: [
@@ -164,7 +178,7 @@ export default withMermaid(defineConfig({
         { text: '实战项目', link: '/projects/' },
         { text: '我的工具', link: '/tools/' }
       ] },
-      { text: '收藏', items: [
+      { text: '阅读', items: [
         { text: '拾珍录', link: '/tutorials/treasures/' },
         { text: '书单推荐', link: '/recommendations/' },
         { text: '面试宝典', link: '/interview/' }
@@ -1044,8 +1058,8 @@ export default withMermaid(defineConfig({
 
     // 页脚
     footer: {
-      message: '代码之外，探索人生更多可能 · <a href="/about/">关于我</a> · <a href="/policies/privacy-policy">隐私政策</a> · <a href="/policies/terms">服务条款</a> · <a href="/policies/disclaimer">免责声明</a> · <a href="/policies/contact">联系我们</a>',
-      copyright: 'Copyright © 2023-present 境焕<span id="site-runtime"></span><span id="site-visits-container"></span><span class="footer-motto">他日卧龙终得雨 今朝放鹤且冲天</span>'
+      message: '<span class="footer-brand">PoeticCoder</span> · 以诗心写代码，以匠心走人生 · <a href="/about/">关于我</a> · <a href="/policies/privacy-policy">隐私政策</a> · <a href="/policies/terms">服务条款</a> · <a href="/policies/disclaimer">免责声明</a> · <a href="/policies/contact">联系我们</a>',
+      copyright: '© 2023–present 境焕 · PoeticCoder<span id="site-runtime"></span><span id="site-visits-container"></span><span class="footer-motto">他日卧龙终得雨 今朝放鹤且冲天</span>'
     },
 
     // 搜索
@@ -1113,16 +1127,16 @@ export default withMermaid(defineConfig({
 
     // 2. Open Graph (社交媒体分享)
     head.push(['meta', { property: 'og:url', content: url }])
-    head.push(['meta', { property: 'og:title', content: pageData.title || "境焕的博客" }])
-    head.push(['meta', { property: 'og:description', content: pageData.description || "境焕的个人博客：写过多年 Java 与 AI 工程，如今探索量化交易、Web3、健身与薄肌理论，记录实践与复盘。" }])
+    head.push(['meta', { property: 'og:title', content: pageData.title || SITE_TITLE }])
+    head.push(['meta', { property: 'og:description', content: pageData.description || SITE_DESCRIPTION }])
     // 使用默认封面图，如果有文章特定封面图可以在 frontmatter 中指定 cover 字段
     const image = pageData.frontmatter.cover || 'https://www.poeticcoder.com/logo.png'
     head.push(['meta', { property: 'og:image', content: image }])
 
     // 3. Twitter Card
     head.push(['meta', { name: 'twitter:card', content: 'summary_large_image' }])
-    head.push(['meta', { name: 'twitter:title', content: pageData.title || "境焕的博客" }])
-    head.push(['meta', { name: 'twitter:description', content: pageData.description || "境焕的个人博客：写过多年 Java 与 AI 工程，如今探索量化交易、Web3、健身与薄肌理论，记录实践与复盘。" }])
+    head.push(['meta', { name: 'twitter:title', content: pageData.title || SITE_TITLE }])
+    head.push(['meta', { name: 'twitter:description', content: pageData.description || SITE_DESCRIPTION }])
     head.push(['meta', { name: 'twitter:image', content: image }])
 
     // 4. JSON-LD (结构化数据)

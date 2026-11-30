@@ -1,102 +1,182 @@
-/* Shared editorial design tokens. Font loading remains owned by font-loader.ts. */
+/* ==========================================================================
+   PoeticCoder Design Tokens
+   Build with logic. Live with poetry. —— 以诗心写代码，以匠心走人生。
+   Layer 1: brand primitives (--pc-*)  ·  Layer 2: semantic UI (--ui-*)
+   Layer 3: VitePress bridge (--vp-*). Components consume layer 2/3 only.
+   ========================================================================== */
 :root {
-  --vp-c-bg: #FAFAF7;
-  --vp-c-bg-alt: #F3F2EE;
-  --vp-c-bg-soft: #F3F2EE;
-  --vp-c-bg-elv: #FFFFFF;
-  --ui-surface: #FFFFFF;
-  --vp-c-divider: #E7E5DF;
-  --vp-c-border: #E7E5DF;
-  --vp-c-gutter: #E7E5DF;
-  --vp-c-text-1: #1C1B19;
-  --vp-c-text-2: #5F5C55;
-  --vp-c-text-3: #8F8B82;
-  /* The supplied text-3 palette is reserved for non-text decoration: AA text uses muted. */
-  --ui-muted: #706C64;
+  /* — Brand primitives — */
+  --pc-paper: #F8F7F2;
+  --pc-paper-2: #F1EFE7;
+  --pc-paper-3: #E9E6DB;
+  --pc-ink: #252C28;
+  --pc-ink-2: #4F5752;
+  --pc-ink-3: #69706A;
+  --pc-pine: #36584A;
+  --pc-pine-deep: #2A463B;
+  --pc-pine-soft: rgb(54 88 74 / 8%);
+  --pc-sand: #B69A73;
+  --pc-sand-ink: #82663F;
+  --pc-sand-soft: rgb(182 154 115 / 14%);
+  --pc-night: #151A18;
+  --pc-night-2: #1B211E;
+  --pc-night-3: #222925;
+  --pc-mist: #E8E6DE;
+
+  /* — Typography — */
+  --pc-font-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --pc-font-sans: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --pc-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* — Semantic surfaces — */
+  --vp-c-bg: var(--pc-paper);
+  --vp-c-bg-alt: var(--pc-paper-2);
+  --vp-c-bg-soft: var(--pc-paper-2);
+  --vp-c-bg-elv: #FCFBF8;
+  --ui-surface: #FCFBF8;
+  --ui-surface-sunken: var(--pc-paper-2);
+  --ui-inverse-bg: var(--pc-night);
+  --ui-inverse-text: var(--pc-mist);
+  --ui-inverse-muted: #A7ADA6;
+  --vp-c-divider: #E2DFD4;
+  --vp-c-border: #D6D2C5;
+  --vp-c-gutter: #E2DFD4;
+  --ui-line-strong: #CBC6B7;
+
+  /* — Semantic text — */
+  --vp-c-text-1: var(--pc-ink);
+  --vp-c-text-2: var(--pc-ink-2);
+  --vp-c-text-3: #8A908A;
+  /* text-3 is decoration-only; AA-compliant secondary text uses --ui-muted. */
+  --ui-muted: var(--pc-ink-3);
   --ui-danger: #A34F4B;
-  --vp-c-brand-1: #1F6F54;
-  --vp-c-brand-2: #185A44;
-  --vp-c-brand-3: #1F6F54;
-  --vp-c-brand-soft: rgb(31 111 84 / 10%);
+
+  /* — Brand semantic — */
+  --vp-c-brand-1: var(--pc-pine);
+  --vp-c-brand-2: var(--pc-pine-deep);
+  --vp-c-brand-3: var(--pc-pine);
+  --vp-c-brand-soft: var(--pc-pine-soft);
   --vp-c-brand-dimm: var(--vp-c-brand-soft);
+  --ui-accent: var(--pc-sand);
+  --ui-accent-text: var(--pc-sand-ink);
+  --ui-accent-soft: var(--pc-sand-soft);
+  --ui-on-brand: #F8F7F2;
+
   --vp-c-default-1: var(--vp-c-text-2);
   --vp-c-default-2: var(--vp-c-border);
   --vp-c-default-3: var(--vp-c-bg-soft);
   --vp-c-default-soft: var(--vp-c-bg-soft);
   --vp-c-tip-1: var(--vp-c-brand-1);
+  --vp-c-tip-2: var(--vp-c-brand-2);
   --vp-c-tip-soft: var(--vp-c-brand-soft);
+  --vp-c-warning-1: var(--pc-sand-ink);
+  --vp-c-warning-soft: var(--pc-sand-soft);
   --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-border: var(--vp-c-brand-1);
   --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-hover-border: var(--vp-c-brand-2);
   --vp-button-brand-text: var(--ui-on-brand);
   --vp-button-brand-hover-text: var(--ui-on-brand);
-  --vp-button-alt-bg: var(--vp-c-bg-soft);
+  --vp-button-alt-bg: transparent;
   --vp-button-alt-text: var(--vp-c-text-1);
-  --vp-button-alt-hover-bg: var(--vp-c-border);
-  --vp-code-bg: var(--vp-c-bg-soft);
-  --vp-code-block-bg: var(--vp-c-bg-soft);
-  --vp-font-family-base: 'HarmonyOS Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --vp-font-family-mono: 'JetBrains Mono', Consolas, monospace;
-  --ui-on-brand: #FFFFFF;
-  --ui-overlay: rgb(0 0 0 / 56%);
-  --ui-shadow: 0 8px 24px rgb(0 0 0 / 8%);
+  --vp-button-alt-hover-bg: var(--vp-c-bg-soft);
+  --vp-code-bg: var(--pc-paper-2);
+  --vp-code-color: var(--pc-pine-deep);
+  --vp-code-block-bg: #F2F0E8;
+  --vp-code-line-highlight-color: rgb(54 88 74 / 8%);
+  --vp-font-family-base: var(--pc-font-sans);
+  --vp-font-family-mono: var(--pc-font-mono);
+  --vp-home-hero-name-color: var(--vp-c-text-1);
+  --vp-local-search-highlight-bg: var(--ui-accent-soft);
+  --vp-local-search-highlight-text: var(--vp-c-text-1);
+
+  /* — Effects & shape — */
+  --ui-overlay: rgb(21 26 24 / 56%);
+  --ui-shadow: 0 1px 2px rgb(37 44 40 / 4%), 0 8px 24px rgb(37 44 40 / 6%);
   --ui-border: 1px;
   --ui-focus: 2px;
-  --ui-radius-input: 8px;
-  --ui-radius-card: 12px;
-  --ui-radius-tag: 6px;
+  --ui-radius-input: 6px;
+  --ui-radius-card: 10px;
+  --ui-radius-tag: 4px;
   --ui-radius-circle: 50%;
   --ui-fast: 180ms;
-  --ui-ease: ease-out;
+  --ui-slow: 420ms;
+  --ui-ease: cubic-bezier(.2, .7, .2, 1);
   --ui-transition: color var(--ui-fast) var(--ui-ease), background-color var(--ui-fast) var(--ui-ease), border-color var(--ui-fast) var(--ui-ease), opacity var(--ui-fast) var(--ui-ease);
-  --ui-inline-code-size: .9em;
+
+  /* — Type scale (1.25 major third, editorial) — */
+  --ui-inline-code-size: .875em;
   --ui-text-xs: 12px;
   --ui-text-meta: 13px;
   --ui-text-sm: 14px;
   --ui-text-base: 16px;
   --ui-text-body-large: 17px;
   --ui-text-lg: 18px;
-  --ui-text-quote: 20px;
-  --ui-text-section: 24px;
-  --ui-text-title: 32px;
-  --ui-text-hero-mobile: 36px;
-  --ui-text-display: 44px;
-  --ui-text-hero: 56px;
-  --ui-leading-body: 1.75;
-  --ui-leading-heading: 1.25;
+  --ui-text-quote: 22px;
+  --ui-text-section: 30px;
+  --ui-text-title: 36px;
+  --ui-text-hero-mobile: 38px;
+  --ui-text-display: 48px;
+  --ui-text-hero: clamp(40px, 5vw, 68px);
+  --ui-leading-body: 1.85;
+  --ui-leading-snug: 1.5;
+  --ui-leading-heading: 1.3;
+  --ui-tracking-label: .14em;
   --ui-weight-body: 400;
   --ui-weight-medium: 500;
   --ui-weight-heading: 600;
-  --ui-content-width: 1152px;
+
+  /* — Layout — */
+  --ui-content-width: 1200px;
   --ui-reading-width: 720px;
-  --ui-hero-copy: 640px;
+  --ui-hero-copy: 560px;
   --ui-nav-height: 64px;
-  --ui-section-gap: 96px;
-  --ui-page-gutter: 32px;
+  --ui-section-gap: 128px;
+  --ui-page-gutter: 40px;
   --ui-float-size: 40px;
-  --ui-icon-size: 24px;
+  --ui-icon-size: 20px;
 }
+
 .dark {
-  --vp-c-bg: #0E0E0D;
-  --vp-c-bg-alt: #161614;
-  --vp-c-bg-soft: #161614;
-  --vp-c-bg-elv: #1A1A18;
-  --ui-surface: #1A1A18;
-  --vp-c-divider: #2A2926;
-  --vp-c-border: #2A2926;
-  --vp-c-gutter: #2A2926;
-  --vp-c-text-1: #ECEAE4;
-  --vp-c-text-2: #A6A29A;
-  --vp-c-text-3: #75726B;
-  --ui-muted: #99958C;
+  --vp-c-bg: var(--pc-night);
+  --vp-c-bg-alt: var(--pc-night-2);
+  --vp-c-bg-soft: var(--pc-night-2);
+  --vp-c-bg-elv: var(--pc-night-3);
+  --ui-surface: var(--pc-night-2);
+  --ui-surface-sunken: #111513;
+  --ui-inverse-bg: #0F1311;
+  --ui-inverse-text: var(--pc-mist);
+  --ui-inverse-muted: #9BA29B;
+  --vp-c-divider: #29302C;
+  --vp-c-border: #343C37;
+  --vp-c-gutter: #29302C;
+  --ui-line-strong: #414A44;
+  --vp-c-text-1: var(--pc-mist);
+  --vp-c-text-2: #B3B8B1;
+  --vp-c-text-3: #6F766F;
+  --ui-muted: #8F968F;
   --ui-danger: #D88E87;
-  --vp-c-brand-1: #5DB592;
-  --vp-c-brand-2: #79C7A6;
-  --vp-c-brand-3: #5DB592;
-  --vp-c-brand-soft: rgb(93 181 146 / 10%);
-  --ui-on-brand: #0E0E0D;
+  --vp-c-brand-1: #8FB8A5;
+  --vp-c-brand-2: #A9CBBA;
+  --vp-c-brand-3: #8FB8A5;
+  --vp-c-brand-soft: rgb(143 184 165 / 10%);
+  --ui-accent: #C9AD84;
+  --ui-accent-text: #CDB38D;
+  --ui-accent-soft: rgb(201 173 132 / 12%);
+  --ui-on-brand: var(--pc-night);
+  --vp-code-bg: var(--pc-night-3);
+  --vp-code-color: #A9CBBA;
+  --vp-code-block-bg: #111513;
+  --vp-code-line-highlight-color: rgb(143 184 165 / 8%);
+  --vp-c-warning-1: #CDB38D;
+  --vp-c-warning-soft: rgb(201 173 132 / 12%);
+  --ui-shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 12px 32px rgb(0 0 0 / 30%);
+}
+@media (max-width: 959px) {
+  :root { --ui-section-gap: 96px; --ui-page-gutter: 28px; }
 }
 @media (max-width: 639px) {
-  :root { --ui-page-gutter: 20px; --ui-section-gap: 64px; }
+  :root { --ui-page-gutter: 20px; --ui-section-gap: 72px; --ui-text-section: 26px; }
 }
 :root {
   --sp-0: 0px;

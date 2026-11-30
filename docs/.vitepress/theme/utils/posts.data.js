@@ -25,6 +25,9 @@ export default createContentLoader('**/*.md', {
         // 排除特定页面和目录
         if (url === '/' || 
             url.startsWith('/about') ||
+            // 网站政策 / 订阅说明等站务页面不是文章
+            url.startsWith('/policies/') ||
+            url.startsWith('/rss') ||
             url.includes('/api-examples') ||
             url.includes('/markdown-examples') ||
             url.endsWith('/index') ||
@@ -69,7 +72,8 @@ export default createContentLoader('**/*.md', {
           views: page.frontmatter.views || 0,
           likes: page.frontmatter.likes || 0,
           comments: page.frontmatter.comments || 0,
-          wordCount: wordCount  // 添加字数统计
+          wordCount: wordCount,  // 添加字数统计
+          featured: !!page.frontmatter.featured  // frontmatter `featured: true` 可置顶到首页精选
         }
       })
       .sort((a, b) => {
