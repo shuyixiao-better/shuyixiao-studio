@@ -1,6 +1,7 @@
 ---
 title: 境焕
 description: 记录我对 AI 的理解、实践和感受
+noindex: true
 ---
 
 # 境焕

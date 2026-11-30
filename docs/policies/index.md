@@ -3,6 +3,7 @@ layout: doc
 title: 网站政策
 description: 本站的隐私政策、服务条款、免责声明与联系方式汇总。
 date: '2026-11-10'
+noindex: true
 ---
 
 # 网站政策

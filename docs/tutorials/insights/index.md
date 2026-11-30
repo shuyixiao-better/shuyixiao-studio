@@ -6,6 +6,7 @@ date: '2025-10-13'
 tags:
   - 技术感悟
 author: 境焕
+noindex: true
 ---
 # 代码与人生
 

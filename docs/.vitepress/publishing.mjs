@@ -48,11 +48,12 @@ export const UNPUBLISHED_PAGES = [
   'tutorials/architecture/security/auth-system/session-auth.md',
   'tutorials/architecture/security/auth-system/sso.md',
   'tutorials/architecture/security/auth-system/third-party-login.md',
-  // 「登科录」专栏中尚未完成的占位稿
-  'tutorials/certifications/system-architect/comprehensive/**',
-  'tutorials/certifications/system-architect/case-study/**',
-  'tutorials/certifications/system-architect/exam-papers/**',
-  'tutorials/certifications/system-architect/thesis/sample-papers.md'
+  // 「登科录」专栏中尚未完成的占位稿（整体暂不发布，待内容充实后恢复）
+  'tutorials/certifications/**',
+  // 批量生成的模板化/低原创度/外链聚合栏目（AdSense 复审前暂不发布，文件保留在仓库）
+  'tutorials/rag/**',
+  'tutorials/treasures/**',
+  'recommendations/**'
 ]
 
 export const isUnpublished = (relPath) =>

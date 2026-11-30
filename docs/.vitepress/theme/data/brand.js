@@ -19,7 +19,7 @@ export const pillars = [
   {
     key: 'engineering', zh: '技术', en: 'Engineering', icon: 'engineering', link: '/articles/',
     desc: 'Java、架构、检索与 AI 工程。把复杂系统拆开，讲清楚。',
-    links: [['RAG 从入门到精通', '/tutorials/rag/'], ['Elasticsearch', '/tutorials/es/'], ['筑·匠 架构', '/tutorials/architecture/']]
+    links: [['Elasticsearch', '/tutorials/es/'], ['每周算法', '/tutorials/algorithm/'], ['筑·匠 架构', '/tutorials/architecture/']]
   },
   {
     key: 'product', zh: '产品', en: 'Products', icon: 'product', link: '/projects/',
@@ -37,9 +37,9 @@ export const pillars = [
     links: [['代码与人生', '/tutorials/insights/'], ['漫思录', '/tutorials/musings/'], ['拾遗录', '/tutorials/explorations/']]
   },
   {
-    key: 'reading', zh: '阅读', en: 'Library', icon: 'reading', link: '/recommendations/',
-    desc: '读过并愿意推荐的书，以及工作中遇见的珍贵资源。',
-    links: [['书单推荐', '/recommendations/'], ['拾珍录', '/tutorials/treasures/'], ['每周算法', '/tutorials/algorithm/']]
+    key: 'reading', zh: '阅读', en: 'Library', icon: 'reading', link: '/articles/',
+    desc: '沉淀下来的技术专栏、工程复盘与长期主义写作。',
+    links: [['全部文章', '/articles/'], ['每周算法', '/tutorials/algorithm/'], ['RSS 订阅', '/rss/']]
   }
 ]
 

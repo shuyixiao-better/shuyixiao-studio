@@ -115,7 +115,8 @@ async function getPostsData() {
       '!**/index.md',
       '!api-examples.md',
       '!markdown-examples.md',
-      '!about/**'
+      '!about/**',
+      '!policies/**'
     ], { cwd: docsPath })
     
     for (const file of files) {

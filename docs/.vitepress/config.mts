@@ -203,7 +203,6 @@ export default withMermaid(defineConfig({
           text: '版本日志',
           collapsed: false,
           items: [
-            { text: 'v2025.9.8 (敬请期待)', link: '/articles/MyBatis-Log-Panda#v2025-9-8-敬请期待' },
             { text: 'v2025.9.7 (2026-01-28)', link: '/articles/MyBatis-Log-Panda#v2025-9-7-2026-01-28' },
             { text: 'v2025.9.6 (2026-01-23)', link: '/articles/MyBatis-Log-Panda#v2025-9-6-2026-01-23' },
             { text: 'v2025.9.5 (2026-01-20)', link: '/articles/MyBatis-Log-Panda#v2025-9-5-2026-01-20' },
@@ -222,7 +221,6 @@ export default withMermaid(defineConfig({
           text: '版本日志',
           collapsed: false,
           items: [
-            { text: 'v2025.7.1 (敬请期待)', link: '/articles/elasticsearch-log-info#v2025-7-1-敬请期待' },
             { text: 'v2025.6.1 (2026-01-17)', link: '/articles/elasticsearch-log-info#v2025-6-1-2026-01-17' },
             { text: 'v2025.5.1 (2025-12-08)', link: '/articles/elasticsearch-log-info#v2025-5-1-2025-12-08' },
             { text: 'v2025.4.1 (2025-12-05)', link: '/articles/elasticsearch-log-info#v2025-4-1-2025-12-05' }
@@ -234,7 +232,6 @@ export default withMermaid(defineConfig({
           text: '版本日志',
           collapsed: false,
           items: [
-            { text: 'v1.7.0 (敬请期待)', link: '/articles/gitpulse-intro#v1-7-0-敬请期待' },
             { text: 'v1.6.0 (2026-01-27)', link: '/articles/gitpulse-intro#v1-6-0-2026-01-27' },
             { text: 'v1.5.0 (2026-01-26)', link: '/articles/gitpulse-intro#v1-5-0-2026-01-26' },
             { text: 'v1.4.0 (2026-01-22)', link: '/articles/gitpulse-intro#v1-4-0-2026-01-22' },
@@ -266,7 +263,6 @@ export default withMermaid(defineConfig({
           text: '版本日志',
           collapsed: false,
           items: [
-            { text: 'v2.4.8 (敬请期待)', link: '/articles/panda-coder-intro#v2-4-8-敬请期待' },
             { text: 'v2.4.7 (2025-11-19)', link: '/articles/panda-coder-intro#v2-4-7-2025-11-19' },
             { text: 'v2.4.6 (2025-11-14)', link: '/articles/panda-coder-intro#v2-4-6-2025-11-14' },
             { text: 'v2.4.5 (2025-11-4)', link: '/articles/panda-coder-intro#v2-4-5-2025-11-4' },
@@ -636,7 +632,6 @@ export default withMermaid(defineConfig({
                 { text: 'MCP Inspector（v0.19.0）能力标签页解读', link: '/tutorials/insights/growth/MCP Inspector（v0.19.0）能力标签页解读' },
                 { text: 'RESTful，JSON-RPC，HTTP之前的关系', link: '/tutorials/insights/growth/RESTful，JSON-RPC，HTTP之前的关系' },
                 { text: '程序员在 AI 时代如何打磨技能、实现财富增长飞轮', link: '/tutorials/insights/growth/程序员在 AI 时代如何打磨技能、实现财富增长飞轮' },
-                { text: 'RESTful，JSON-RPC，HTTP之前的关系', link: '/tutorials/insights/growth/RESTful，JSON-RPC，HTTP之前的关系' },
                 { text: 'MCP工具模块开发的心得记录V1.0', link: '/tutorials/insights/growth/MCP工具模块开发的心得记录V1.0' },
                 { text: 'Claude Code 插件市场项目详细文档', link: '/tutorials/insights/growth/Claude Code 插件市场项目详细文档' },
                 { text: '实习生“听多了反而更乱”——服务端开发的自救方法论', link: '/tutorials/insights/growth/实习生“听多了反而更乱”——服务端开发的自救方法论' },
@@ -662,7 +657,7 @@ export default withMermaid(defineConfig({
                 { text: 'RAG评估必备 | Recall@K、MRR、NDCG 三指标，一文彻底讲透', link: '/tutorials/insights/growth/Recall@K、MRR、NDCG 三指标，一文彻底讲透' },
                 { text: '我把设备指纹生成逻辑拆开了：它到底凭什么区分不同设备？', link: '/tutorials/insights/growth/我把设备指纹生成逻辑拆开了：它到底凭什么区分不同设备？' },
                 { text: '一个 YML 开关，搞定 Chat 接口透明转发：支持跨环境调用的轻量级网关实践', link: '/tutorials/insights/growth/一个 YML 开关，搞定 Chat 接口透明转发：支持跨环境调用的轻量级网关实践' },
-                { text: '一个 YML 开关，搞定 Chat 接口透明转发：支持跨环境调用的轻量级网关实践', link: '/tutorials/insights/growth/Avernet_WSL_Windows版本手册.md' }
+                { text: 'Windows + WSL2 完整部署 Avernet：从环境搭建到 6 Bot 协作演示', link: '/tutorials/insights/growth/Avernet_WSL_Windows版本手册' }
               ]
             },
             {

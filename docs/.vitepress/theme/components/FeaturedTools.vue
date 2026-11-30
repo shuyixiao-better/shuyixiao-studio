@@ -31,14 +31,14 @@
           <div class="tool-card-arrow">→</div>
         </a>
 
-        <a href="/recommendations/" class="featured-tool-card">
-          <div class="tool-card-icon"><LineIcon name="book" /></div>
+        <a href="/articles/gitpulse-intro" class="featured-tool-card">
+          <div class="tool-card-icon"><LineIcon name="code" /></div>
           <div class="tool-card-content">
-            <h3 class="tool-card-title">书单推荐</h3>
-            <p class="tool-card-desc">精选技术与人生好书，助力成长之路</p>
+            <h3 class="tool-card-title">GitPulse</h3>
+            <p class="tool-card-desc">把 Git 提交转化为可量化的工作复盘与周报数据</p>
             <div class="tool-card-tags">
-              <span class="tool-badge">阅读</span>
-              <span class="tool-badge">成长</span>
+              <span class="tool-badge">IDEA插件</span>
+              <span class="tool-badge">效率</span>
             </div>
           </div>
           <div class="tool-card-arrow">→</div>
