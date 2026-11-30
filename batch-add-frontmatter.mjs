@@ -122,7 +122,7 @@ function inferTags(content, filePath) {
 /**
  * 生成 frontmatter
  */
-function generateFrontmatter(title, description, tags = [], author = '境焕说AI') {
+function generateFrontmatter(title, description, tags = [], author = '境焕') {
   let lines = ['---'];
   lines.push('layout: doc');
   lines.push(`title: ${title}`);

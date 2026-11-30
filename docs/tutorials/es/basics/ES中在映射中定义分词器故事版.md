@@ -6,7 +6,7 @@ description: >-
 date: '2025-10-09'
 tags:
   - Elasticsearch
-author: 境焕说AI
+author: 境焕
 ---
 # ES中在映射中定义分词器故事版
 

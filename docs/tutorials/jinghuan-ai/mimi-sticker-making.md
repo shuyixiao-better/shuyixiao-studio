@@ -6,7 +6,7 @@ tags:
   - AI创作
   - 表情包
   - 宠物
-author: 境焕说AI
+author: 境焕
 ---
 
 # 从 ChatGPT Images 2.6 到「咪咪的生活日记」：我如何做一套猫咪表情包

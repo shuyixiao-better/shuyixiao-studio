@@ -10,7 +10,7 @@ tags:
   - Java
   - Spring Boot
   - 架构设计
-author: 境焕说AI
+author: 境焕
 ---
 # 1、Java客户端版本概览
 

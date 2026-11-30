@@ -6,7 +6,7 @@ date: '2025-10-09'
 tags:
   - Elasticsearch
   - Java
-author: 境焕说AI
+author: 境焕
 ---
 # ES中Text vs Keyword故事版
 

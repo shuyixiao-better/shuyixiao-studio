@@ -6,7 +6,7 @@ date: '2025-10-09'
 tags:
   - 技术探索
   - Java
-author: 境焕说AI
+author: 境焕
 noindex: true
 ---
 # 【示例】初探某技术

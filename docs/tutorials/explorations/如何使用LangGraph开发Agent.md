@@ -7,7 +7,7 @@ tags:
   - 技术探索
   - Java
   - AI
-author: 境焕说AI
+author: 境焕
 ---
 # 如何使用LangGraph开发Agent
 

@@ -7,7 +7,7 @@ tags:
   - AI
   - 架构设计
   - 教程
-author: 境焕说AI
+author: 境焕
 ---
 # 示例：捕捉灵感的瞬间
 

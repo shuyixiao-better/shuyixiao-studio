@@ -5,7 +5,7 @@ description: 欢迎来到算法专栏！这里每周分享一道精选算法题�
 date: '2025-10-13'
 tags:
   - 算法
-author: 境焕说AI
+author: 境焕
 ---
 # 每周一道算法题
 

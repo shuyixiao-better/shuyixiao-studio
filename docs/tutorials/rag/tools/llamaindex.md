@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - 开发工具
-author: 境焕说AI
+author: 境焕
 ---
 # LlamaIndex应用
 

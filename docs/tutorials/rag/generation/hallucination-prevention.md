@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - 架构设计
-author: 境焕说AI
+author: 境焕
 ---
 # 幻觉问题解决
 

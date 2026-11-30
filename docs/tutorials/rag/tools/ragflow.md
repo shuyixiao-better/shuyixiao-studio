@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - Git
-author: 境焕说AI
+author: 境焕
 ---
 # RAGFlow使用指南
 

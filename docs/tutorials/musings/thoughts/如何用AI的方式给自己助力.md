@@ -7,7 +7,7 @@ tags:
   - AI
   - 测试
   - 开发技巧
-author: 境焕说AI
+author: 境焕
 ---
 
 # 如何用AI的方式给自己助力

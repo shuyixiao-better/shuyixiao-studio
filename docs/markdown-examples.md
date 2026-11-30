@@ -7,7 +7,7 @@ description: >-
 date: '2025-10-13'
 tags:
   - Elasticsearch
-author: 境焕说AI
+author: 境焕
 ---
 # Markdown Extension Examples
 

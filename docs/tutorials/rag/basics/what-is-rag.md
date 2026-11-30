@@ -8,7 +8,7 @@ tags:
   - AI
   - 架构设计
   - 教程
-author: 境焕说AI
+author: 境焕
 ---
 # 什么是RAG
 

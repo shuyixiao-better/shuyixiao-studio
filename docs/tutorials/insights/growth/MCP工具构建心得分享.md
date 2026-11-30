@@ -10,7 +10,7 @@ tags:
   - 开发工具
   - 调试
   - 大模型
-author: 境焕说AI
+author: 境焕
 ---
 
 ##  MCP 是啥

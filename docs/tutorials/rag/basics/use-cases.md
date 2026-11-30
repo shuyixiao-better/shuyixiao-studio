@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - 教程
-author: 境焕说AI
+author: 境焕
 ---
 # RAG的应用场景
 

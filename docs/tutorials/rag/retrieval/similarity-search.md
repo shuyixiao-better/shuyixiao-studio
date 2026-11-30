@@ -7,7 +7,7 @@ tags:
   - Python
   - RAG
   - AI
-author: 境焕说AI
+author: 境焕
 ---
 # 相似度检索算法
 

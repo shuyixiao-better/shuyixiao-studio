@@ -7,7 +7,7 @@ tags:
   - Python
   - RAG
   - AI
-author: 境焕说AI
+author: 境焕
 ---
 # LangChain实战
 

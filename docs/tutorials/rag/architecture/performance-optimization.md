@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - 架构设计
-author: 境焕说AI
+author: 境焕
 ---
 # 性能优化策略
 

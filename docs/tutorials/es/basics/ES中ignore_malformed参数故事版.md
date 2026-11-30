@@ -8,7 +8,7 @@ date: '2025-10-09'
 tags:
   - Elasticsearch
   - Java
-author: 境焕说AI
+author: 境焕
 ---
 # ES中ignore_malformed参数故事版
 

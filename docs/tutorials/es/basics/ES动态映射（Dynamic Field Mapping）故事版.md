@@ -6,7 +6,7 @@ date: '2025-10-09'
 tags:
   - Elasticsearch
   - Java
-author: 境焕说AI
+author: 境焕
 ---
 # ES动态映射（Dynamic Field Mapping）故事版
 

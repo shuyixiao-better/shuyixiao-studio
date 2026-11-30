@@ -5,7 +5,7 @@ description: 记录第一次上手新语言、新框架、新工具的真实过�
 date: '2025-10-13'
 tags:
   - 探索
-author: 境焕说AI
+author: 境焕
 ---
 # 拾遗录
 

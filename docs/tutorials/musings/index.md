@@ -6,7 +6,7 @@ date: '2025-12-31'
 tags:
   - AI
   - 技术趋势
-author: 境焕说AI
+author: 境焕
 ---
 # 漫思录
 

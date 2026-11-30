@@ -9,7 +9,7 @@ date: '2025-10-09'
 tags:
   - Elasticsearch
   - Java
-author: 境焕说AI
+author: 境焕
 ---
 ## 一、聚合查询概述
 

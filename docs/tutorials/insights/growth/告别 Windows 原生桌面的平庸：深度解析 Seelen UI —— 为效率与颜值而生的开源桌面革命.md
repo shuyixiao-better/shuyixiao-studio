@@ -5,7 +5,7 @@ description: '作为一名在效率工具领域摸爬滚打多年的博主，我
 date: '2025-12-31'
 tags:
   - 架构设计
-author: 境焕说AI
+author: 境焕
 ---
 # 告别 Windows 原生桌面的平庸：深度解析 Seelen UI —— 为效率与颜值而生的开源桌面革命
 

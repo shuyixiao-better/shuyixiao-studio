@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - 教程
-author: 境焕说AI
+author: 境焕
 ---
 # 向量化模型选择
 

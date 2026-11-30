@@ -9,7 +9,7 @@ tags:
   - 架构设计
   - 微服务
   - 教程
-author: 境焕说AI
+author: 境焕
 ---
 # RAG从入门到精通
 

@@ -11,7 +11,7 @@ tags:
   - 镜像交付
   - 交付流程
   - DevOps
-author: 境焕说AI
+author: 境焕
 ---
 
 ## 客户现场没有外网，Docker 服务怎么部署？

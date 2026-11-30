@@ -8,7 +8,7 @@ tags:
   - 文档解析
   - RAG
   - Apache Tika
-author: 境焕说AI
+author: 境焕
 ---
 
 # TorchV Unstructured：强大的文档解析库

@@ -5,7 +5,7 @@ description: 想象数字村每年举办一次**美食评分大赛**，三位风
 date: '2025-10-09'
 tags:
   - Elasticsearch
-author: 境焕说AI
+author: 境焕
 ---
 # ES中similarity参数故事版
 

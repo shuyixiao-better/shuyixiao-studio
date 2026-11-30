@@ -9,7 +9,7 @@ tags:
   - 技术探索
   - Java
   - Rust
-author: 境焕说AI
+author: 境焕
 ---
 # 初探 Rust：系统编程语言的诗与远方
 

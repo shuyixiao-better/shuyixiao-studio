@@ -7,7 +7,7 @@ tags:
   - Java
   - 虚拟线程
   - 教程
-author: 境焕说AI
+author: 境焕
 ---
 
 # Java 虚拟线程（Virtual Threads）深度解析

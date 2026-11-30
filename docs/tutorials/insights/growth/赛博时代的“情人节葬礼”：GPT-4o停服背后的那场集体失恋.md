@@ -12,7 +12,7 @@ tags:
   - 伦理
   - OpenAI
   - 社会观察
-author: 境焕说AI
+author: 境焕
 ---
 
 # 赛博时代的"情人节葬礼"：GPT-4o停服背后的那场集体失恋

@@ -19,17 +19,17 @@ const __dirname = dirname(__filename)
 
 // 配置
 const RSS_CONFIG = {
-  title: '境焕说AI的技术博客',
+  title: '境焕的技术博客',
   link: 'https://www.poeticcoder.com',
   description: '专注于AI工程化落地的技术博客 | IDEA插件-PandaCoder作者 | 持续输出优质技术内容',
   language: 'zh-CN',
-  managingEditor: 'yixiaoshu88@163.com (境焕说AI)',
-  webMaster: 'yixiaoshu88@163.com (境焕说AI)',
-  copyright: 'Copyright © 2023-present 境焕说AI',
+  managingEditor: 'yixiaoshu88@163.com (境焕)',
+  webMaster: 'yixiaoshu88@163.com (境焕)',
+  copyright: 'Copyright © 2023-present 境焕',
   ttl: 60,
   generator: 'VitePress RSS Generator',
   maxItems: 50,
-  author: '境焕说AI'
+  author: '境焕'
 }
 
 // 格式化日期为 RSS 标准格式

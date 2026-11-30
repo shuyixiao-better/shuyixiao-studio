@@ -5,7 +5,7 @@ description: 想象一下，你有两个图书馆：
 date: '2025-10-09'
 tags:
   - Elasticsearch
-author: 境焕说AI
+author: 境焕
 ---
 # ES字段数据类型讲解基础版
 

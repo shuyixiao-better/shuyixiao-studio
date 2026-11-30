@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - 架构设计
-author: 境焕说AI
+author: 境焕
 ---
 # 文档智能分析
 

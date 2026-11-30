@@ -8,7 +8,7 @@ tags:
   - RAG
   - AI
   - 教程
-author: 境焕说AI
+author: 境焕
 ---
 # 文本分块策略
 

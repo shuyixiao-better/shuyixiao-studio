@@ -7,7 +7,7 @@ description: >-
 date: '2025-10-09'
 tags:
   - Elasticsearch
-author: 境焕说AI
+author: 境焕
 ---
 # ES中_analyze API故事版
 

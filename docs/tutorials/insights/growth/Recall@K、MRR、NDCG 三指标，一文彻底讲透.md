@@ -11,7 +11,7 @@ tags:
   - Recall@K
   - MRR
   - NDCG
-author: 境焕说AI
+author: 境焕
 ---
 ![](https://shuyixiao.oss-cn-hangzhou.aliyuncs.com/image-20260417101306635.png)
 
